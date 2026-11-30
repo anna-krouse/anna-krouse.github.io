@@ -3,27 +3,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name | Portfolio</title>
+  <title>Anna Krouse | Writer, journalist, teacher</title>
+  <meta name="description" content="Writing, journalism, and teaching materials by Anna Krouse.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Anna Krouse</h1>
-    <p>Web developer · Designer · Whatever you are</p>
+  <header class="site-header">
+    <a class="name" href="#top">Anna Krouse</a>
+    <nav aria-label="Main">
+      <a href="#writing">Writing</a>
+      <a href="#journalism">Journalism</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
 
-  <section>
-    <h2>Projects</h2>
-    <article>
-      <h3>Project One</h3>
-      <p>Short description of what it does and what you used.</p>
-      <a href="https://github.com/you/project-one">View on GitHub</a>
-    </article>
-  </section>
+  <main id="top">
+    <section class="intro">
+      <h1>I write, report, and teach.</h1>
+      <p>
+        [Replace this with two or three sentences in your own voice: what you cover,
+        where your work has appeared, and what you teach.]
+      </p>
+    </section>
 
-  <section>
-    <h2>Contact</h2>
-    <p>annakrouse2@gmail.com</p>
-  </section>
+    <section id="writing">
+      <h2>Writing</h2>
+      <article>
+        <h3><a href="#">Title of a piece</a></h3>
+        <p class="meta">Publication, Month Year</p>
+        <p>One sentence on what the piece is about and why it matters.</p>
+      </article>
+      <article>
+        <h3><a href="#">Title of another piece</a></h3>
+        <p class="meta">Publication, Month Year</p>
+        <p>One sentence on what the piece is about and why it matters.</p>
+      </article>
+    </section>
+
+    <section id="journalism">
+      <h2>Journalism</h2>
+      <article>
+        <h3><a href="#">Headline of a story</a></h3>
+        <p class="meta">Outlet, Month Year</p>
+        <p>A line on the story and your role in it.</p>
+      </article>
+      <article>
+        <h3><a href="#">Headline of another story</a></h3>
+        <p class="meta">Outlet, Month Year</p>
+        <p>A line on the story and your role in it.</p>
+      </article>
+    </section>
+
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <article>
+        <h3><a href="materials/lesson-plan.pdf">Name of a lesson or unit</a></h3>
+        <p class="meta">Grade level or course, PDF</p>
+        <p>What students do, and what they learn.</p>
+      </article>
+      <article>
+        <h3><a href="materials/handout.pdf">Name of a handout or assignment</a></h3>
+        <p class="meta">Grade level or course, PDF</p>
+        <p>What students do, and what they learn.</p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>The best way to reach me is <a href="mailto:annakrouse2@gmail.com">annakrouse2@gmail.com</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Anna Krouse</p>
+  </footer>
 </body>
 </html>
