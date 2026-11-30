@@ -76,7 +76,10 @@ h1 {
   letter-spacing: -0.015em;
 }
 
-.intro p { margin: 0; font-style: italic; color: var(--muted); }
+.intro p { margin: 0; color: var(--ink); }
+
+.about p { margin: 0 0 1.25rem; }
+.about p:last-child { margin-bottom: 0; }
 
 /* ---------- Sections ---------- */
 section { padding: 2.5rem 0; border-top: 1px solid var(--rule); }
